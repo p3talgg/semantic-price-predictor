@@ -1,0 +1,19 @@
+# Local datasets, models and generated files
+data/
+artifacts/
+*.csv
+*.jsonl
+*.log
+*.prefetch
+*.safetensors
+*.joblib
+*.pt
+*.pth
+*.bin
+*.zip
+.env
+.venv*/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
